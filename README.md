@@ -9,14 +9,13 @@ Não é um perfil de quem já sabe tudo — é o registro de quem está aprenden
 - HTML e CSS, para montar e estilizar as páginas
 - JavaScript, para deixar as páginas interativas
 - jQuery e Bootstrap, que apareceram bastante nos meus exercícios
-- React com Vite e Tailwind, que comecei a explorar no meu portfólio
+- React com Vite e Tailwind, que comecei a explorar 
 - Python, que estou aprendendo para o back-end e para entender como a parte de trás das aplicações funciona
 - Git e GitHub, para versionar tudo que faço
 
 ## Projetos que fiz pelo caminho
 
 - [loja-virtual](https://github.com/Renatoliveira32/loja-virtual) — a TechStore, uma página de loja de eletrônicos
-- [portifolio](https://github.com/Renatoliveira32/portifolio) — meus primeiros passos com React e Vite
 - [site-gamesshop](https://github.com/Renatoliveira32/site-gamesshop) — site de uma loja de games
 - [portal-noticias](https://github.com/Renatoliveira32/portal-noticias) — um portal de notícias simples, organizado por editorias
 - [agenda-contatos](https://github.com/Renatoliveira32/agenda-contatos) — agenda feita para praticar JavaScript
