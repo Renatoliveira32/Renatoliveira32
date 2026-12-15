@@ -1,6 +1,6 @@
 # Oi, eu sou o Renato 👋
 
-Estou em transição de carreira e aprendendo desenvolvimento web, front-end e back-end, em um curso na EBAC. Uso este GitHub para guardar minha evolução nessa nova fase. Comecei pelos exercícios mais básicos de HTML, CSS e Git, fui montando projetos um pouco maiores com JavaScript, jQuery e Bootstrap, e agora estou dando os primeiros passos com React no front e estudando Python para a parte de back-end.
+Venho da área de vendas e estou em transição de carreira, aprendendo desenvolvimento web, front-end e back-end, em um curso na EBAC. Uso este GitHub para guardar minha evolução nessa nova fase. Comecei pelos exercícios mais básicos de HTML, CSS e Git, fui montando projetos um pouco maiores com JavaScript, jQuery e Bootstrap, e agora estou dando os primeiros passos com React no front e estudando Python para a parte de back-end.
 
 Não é um perfil de quem já sabe tudo — é o registro de quem está aprendendo, errando, corrigindo e melhorando um projeto de cada vez.
 
